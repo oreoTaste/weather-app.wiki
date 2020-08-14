@@ -5,6 +5,7 @@
 -> npm install -g expo-cli
 4. npm add axios : axios 설치하기
 5. https://openweathermap.org/ 가입하기 : 해당 사이트에서 API를 이용해 날씨정보를 가지고 올 예정
+6. npm i prop-types : prop-types 설치 : props 형식을 체크해준다.
 
 [시작하기]
 1. expo init 폴더명 : git init와 유사

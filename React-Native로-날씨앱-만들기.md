@@ -9,4 +9,5 @@
 
 [시작하기]
 1. expo init 폴더명 : git init와 유사
-2. expo install expo-location : expo-location(위치정보를 다루는 라이브러리) 설치하기
+2. expo install expo-location : expo-location (위치정보를 다루는 라이브러리) 설치하기
+3. expo install expo-linear-gradient : expo-linear-gradiant (그라이던트를 표현해주는 라이브러리) 설치하기

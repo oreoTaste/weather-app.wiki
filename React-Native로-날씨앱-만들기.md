@@ -3,6 +3,7 @@
 2. npm버전 6이상 설치
 3. expo client 설치하기
 -> npm install -g expo-cli
+4. npm add axios : axios 설치하기
 
 [시작하기]
 1. expo init 폴더명 : git init와 유사
